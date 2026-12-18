@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "39b1bb7ed8125009fa27a6e38f7580aee65e7eced47d0aa275262cb2c88f5716"
+            "sha256": "c838aaa6364ee691ec5e3fd112a33230fc8a2cdd8b48d2dce3d672518a10e82b"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -393,12 +393,12 @@
         },
         "google-auth": {
             "hashes": [
-                "sha256:bfe8f0e09f8e58e8e4c84cb05852a6ec7cfc41f843700b5ff79f3fd77e06914f",
-                "sha256:f3f9ca7647419e331d8e3683f4347afc0ef55e7d1f7e7d350de3291fa8dfaf42"
+                "sha256:726e51026e783101621746efabc8331ab2bf5551dd752e18f9f3af5f7e1a694f",
+                "sha256:c42e7b4d62e15881fd41c222faa23b282c50b49814402c06f1dbe19619505606"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==2.63.5"
+            "version": "==2.63.6"
         },
         "google-auth-httplib2": {
             "hashes": [
@@ -435,12 +435,12 @@
         },
         "lucos-schedule-tracker-pythonclient": {
             "hashes": [
-                "sha256:5f5398f77934141d13d1e55d49b2754e03a65d2d72498244e589b3497a46d218",
-                "sha256:ecf4e48d9aafd1ab3b5af5ea48103acbbc5fc197a135988717a4e77067f07c44"
+                "sha256:2e808088158dc17ab4050c08936de3214d1d023153b60c9c34786d14bc4c680c",
+                "sha256:baca5fe7562fd86675b8fe455a06eededae1672950a132d1e62c677f62b27fae"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==2.0.26"
+            "version": "==2.0.27"
         },
         "opentelemetry-api": {
             "hashes": [
@@ -531,11 +531,11 @@
         },
         "urllib3": {
             "hashes": [
-                "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
-                "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+                "sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+                "sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
             ],
             "markers": "python_version >= '3.10'",
-            "version": "==2.8.0"
+            "version": "==2.8.1"
         }
     },
     "develop": {}
