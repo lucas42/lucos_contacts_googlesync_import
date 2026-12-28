@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "98351795a6e3dea36e76c86c0b7d09b2602afd1317a05daa30b80971fda023d0"
+            "sha256": "1c39dd385090eb01c58c1ce9b617d47da5eaf29835983c96e410c70a741a240f"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -436,12 +436,12 @@
         },
         "lucos-schedule-tracker-pythonclient": {
             "hashes": [
-                "sha256:6a1ab1a5c4fd28b179593155d49294940be8627d24b7c1339d63a760ac7d4e86",
-                "sha256:8bc9e068d8da4b7f8ecb065c93e1a4cbd6cc89b8952181243c7687e791c2f6f8"
+                "sha256:3ffcd9553a7812b74b0a1a2ef1ce81ff10f8cc110a1b533b2863ed8269370f58",
+                "sha256:75210016351797b7d335d4c14ba52c226949c066ce73295151d5d35a7dc11a75"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==2.0.28"
+            "version": "==2.0.30"
         },
         "opentelemetry-api": {
             "hashes": [
